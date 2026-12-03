@@ -30,8 +30,9 @@ https://snack.expo.dev/@dai2121/ghinhonhanh
 
 ### - Kết quả thao tác Lưu
 
-envidence/KetQuaLuu.png
+<img width="339" height="528" alt="KetQuaLuu" src="https://github.com/user-attachments/assets/1b2b3f8f-bf9b-4999-bdcf-4e3eb5793886" />
+
 
 ### Ảnh 02 - Kết quả thao tác Xóa
 
-envidence/KetQuaXoa.png
+<img width="337" height="536" alt="KetQuaXoa" src="https://github.com/user-attachments/assets/1448e64c-d27d-491b-81d9-94526a65c535" />
