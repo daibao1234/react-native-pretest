@@ -1,4 +1,3 @@
-
 import React, { useState } from 'react';
 import {
   View,
@@ -52,7 +51,7 @@ export default function App() {
           <View style={styles.button}>
             <Button
               title="Xóa"
-              color="#dc2626"
+              color="#000000"
               onPress={handleClear}
             />
           </View>
