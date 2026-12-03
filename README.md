@@ -30,8 +30,8 @@ https://snack.expo.dev/@dai2121/ghinhonhanh
 
 ### - Kết quả thao tác Lưu
 
-envidence/
+envidence/KetQuaLuu.png
 
 ### Ảnh 02 - Kết quả thao tác Xóa
 
-
+envidence/KetQuaXoa.png
